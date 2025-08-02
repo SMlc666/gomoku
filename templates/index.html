@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask & C++ 五子棋</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Flask & C++ 五子棋</h1>
+    <div class="main-container">
+        <div class="game-area">
+            <canvas id="gomoku-board" width="640" height="640"></canvas>
+            <div id="message-area">欢迎来到五子棋!</div>
+        </div>
+        <div class="controls-area">
+            <h2>游戏设置</h2>
+            <div class="control-group">
+                <label for="game-mode">游戏模式:</label>
+                <select id="game-mode">
+                    <option value="pvp">双人对战 (PvP)</option>
+                    <option value="pve">电脑对战 (PvE)</option>
+                </select>
+            </div>
+            <div class="control-group" id="player-color-group">
+                <label for="player-color">你的执棋:</label>
+                <select id="player-color">
+                    <option value="black">执黑</option>
+                    <option value="white">执白</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <button id="start-game">开始新游戏</button>
+                <button id="undo-move">悔棋</button>
+            </div>
+            <h2>显示选项</h2>
+            <div class="control-group">
+                <input type="checkbox" id="show-order" checked>
+                <label for="show-order">显示落子顺序</label>
+            </div>
+            <div class="control-group">
+                <input type="checkbox" id="highlight-last" checked>
+                <label for="highlight-last">高亮最后落子</label>
+            </div>
+            <div class="control-group">
+                <input type="checkbox" id="show-ai-debug">
+                <label for="show-ai-debug">显示AI评估分数</label>
+            </div>
+        </div>
+        <div class="chart-container">
+            <h2>局势评估</h2>
+            <canvas id="evaluation-chart"></canvas>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

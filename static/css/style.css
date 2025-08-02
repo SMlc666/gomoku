@@ -1,0 +1,103 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #1d2129;
+}
+
+.main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.game-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#gomoku-board {
+    background-color: #e4bda0; /* 木质棋盘背景色 */
+    border: 2px solid #6d4c41;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#message-area {
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #d32f2f;
+    height: 30px;
+}
+
+.controls-area {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    min-width: 250px;
+}
+
+.control-group {
+    margin-bottom: 20px;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.control-group select, .control-group button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+.control-group button {
+    background-color: #4267B2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.control-group button:hover {
+    background-color: #365899;
+}
+
+#undo-move {
+    background-color: #f44336;
+}
+
+#undo-move:hover {
+    background-color: #d32f2f;
+}
+
+.control-group input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* --- Chart Container --- */
+.chart-container {
+    width: 100%;
+    height: 250px; /* 关键：为图表容器设置一个固定的高度 */
+    margin-top: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    position: relative; /* 确保内部的canvas定位正确 */
+}
